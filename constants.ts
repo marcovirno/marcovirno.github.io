@@ -6,6 +6,72 @@ export const ARTIST_SURNAME = "VIRNO";
 export const ARTWORKS: Artwork[] = [
   {
     id: '1',
+    title: 'METROPOLI VELATA',
+    date: 'Dicembre 2026',
+    category: 'Acrilici su legno naturale',
+    dimensions: '28,5 x 45 cm',
+    technique: 'Colori acrilici su legno naturale sagomato a mano.',
+    description: 'La prima cellula a dare vita a una città è la famiglia: una grande istituzione, fondata sull\'unione di persone che condividono e custodiscono valori sani, principi e sentimenti autentici. È nelle mura della famiglia che si costruiscono le prime fondamenta della nostra esistenza, si impara a riconoscere il valore degli affetti e si trova quella forza capace di sostenerci in ogni circostanza. Una presenza pronta a condividere le nostre gioie, a celebrare i nostri successi, ma soprattutto ad accompagnarci nei momenti difficili, aiutandoci a riconoscere i nostri errori e a trovare la strada per superarli. Le vele, protagoniste di questa composizione, diventano metafora della famiglia stessa: strumenti preziosi per intercettare il vento giusto, affrontare le correnti contrarie e trovare il coraggio di navigare anche quando il mare si fa incerto. Perché ogni nuova sfida porta con sé paure e aspettative, ma sapere di poter contare su qualcuno rende meno difficile ogni traversata. Così come una città prende forma attraverso le sue case, le sue strade e le storie di chi la abita, anche la nostra vita si costruisce attraverso legami, sacrifici, insegnamenti e valori che ci accompagnano nel tempo. E forse è proprio questo il significato più autentico della famiglia: essere radice che ci tiene saldi, vela che ci spinge avanti e porto sicuro al quale sapere di poter sempre ritornare. Dedicato alle madri e ai padri che, con il loro esempio, i loro sacrifici e il loro amore, costruiscono ogni giorno le fondamenta di una grande famiglia.',
+    imageUrl: '/images/artwork-144.jpg',
+    operaNumber: '144'
+  },
+  {
+    id: '2',
+    title: 'LA BELLEZZA DI PERDERSI',
+    date: 'Dicembre 2026',
+    category: 'Acrilici su legno naturale',
+    dimensions: '31,5 x 31,5 cm',
+    technique: 'Colori acrilici su legno naturale sagomato a mano.',
+    description: 'Tra vicoli silenziosi e case dai colori che si rincorrono, esiste un luogo in cui il tempo sembra rallentare e la semplicità ritrova il suo valore più autentico. È uno scorcio di quella meravigliosa Italia dei borghi, dove ogni porta custodisce una storia, ogni strada invita a proseguire senza fretta e ogni angolo sembra avere qualcosa da raccontare. Un intreccio di forme, colori e prospettive che si incontrano dando vita a un paesaggio immaginario, sospeso tra le atmosfere umbre e toscane, dove perdersi diventa un modo per ritrovarsi. Qui non occorrono programmi, né destinazioni da raggiungere. Basta camminare, osservare, respirare e lasciare che i pensieri seguano liberamente il proprio percorso. Perché esistono luoghi che non visitiamo soltanto con gli occhi, ma che scegliamo di abitare con l\'anima, anche solo per il tempo di un sogno. Dedicato a chi sa apprezzare la bellezza delle piccole cose e desidera, ogni tanto, ritrovare sé stesso lontano dalla fretta del mondo.',
+    imageUrl: '/images/artwork-143.jpg',
+    operaNumber: '143'
+  },
+  {
+    id: '3',
+    title: 'CAPRI, UN ANGOLO DI QUIETE',
+    date: 'Novembre 2026',
+    category: 'Acrilici su legno naturale',
+    dimensions: '30 x 30 cm',
+    technique: 'Colori acrilici su legno naturale sagomato a mano.',
+    description: 'Ci sono luoghi che non hanno bisogno di grandi scenari per emozionare, perché la loro bellezza si nasconde nelle piccole cose. Uno scorcio di Capri, dove le case colorate si affacciano sul mare, un albero sembra custodire silenziosamente il paesaggio e una piccola vela si lascia accompagnare dal vento, senza fretta, verso nuovi orizzonti. Qui tutto sembra trovare il proprio equilibrio: i colori si incontrano, il mare respira lentamente e il cielo accoglie il volo di chi attraversa la libertà. È la bellezza della semplicità, quella che non cerca attenzioni e non ha bisogno di apparire, ma sa regalare serenità a chi si concede il tempo di osservarla. Perché, a volte, la felicità non è cercare luoghi straordinari, ma saper riconoscere lo straordinario nei luoghi più semplici. Dedicato a chi sa fermarsi, respirare e ritrovare la serenità nelle piccole meraviglie della vita.',
+    imageUrl: '/images/artwork-142.jpg',
+    operaNumber: '142'
+  },
+  {
+    id: '4',
+    title: 'OLTRE LA SOGLIA, L\'INFINITO',
+    date: 'Novembre 2026',
+    category: 'Acrilici su legno naturale',
+    dimensions: '50 x 50 cm',
+    technique: 'Colori acrilici su legno naturale sagomato a mano.',
+    description: 'C\'è sempre una soglia dalla quale osserviamo il mondo, un luogo familiare dal quale impariamo a guardare oltre, lasciando che i nostri pensieri si perdano in orizzonti ancora inesplorati. Davanti a noi, il mare custodisce partenze, ritorni e promesse mai dimenticate. Le barche riposano sulla riva, quasi ad attendere il momento giusto per riprendere il viaggio, mentre una vela si affida al vento, ricordandoci che non sempre possiamo scegliere la direzione, ma possiamo decidere di non smettere di navigare. Nel cielo, un volo attraversa l\'azzurro, perché anche i sogni più lontani hanno bisogno del coraggio di staccarsi da terra. E poi c\'è un albero, saldo e silenzioso, con le sue radici ben piantate nella terra e i suoi rami protesi verso il cielo: un invito a non dimenticare mai da dove veniamo, anche quando sentiamo il desiderio di andare lontano. La vita, in fondo, è proprio questo intreccio di attese e ripartenze, di approdi e nuove destinazioni, di certezze che ci trattengono e desideri che ci spingono oltre. Ci sono momenti in cui abbiamo bisogno di fermarci, altri in cui dobbiamo trovare la forza di salpare, lasciando alle spalle paure, rimpianti e tutto ciò che non ci permette più di guardare avanti. Perché non esiste un solo orizzonte, né una sola strada per raggiungerlo. Esistono il tempo, le occasioni, gli affetti che ci accompagnano e quella sottile fiducia che ci permette di credere ancora in ciò che deve venire. Forse la felicità non consiste nell\'arrivare, ma nel conservare la meraviglia di poter partire ancora, sapendo che ogni nuovo giorno può aprire una porta, disegnare una rotta e restituirci un motivo per sognare. Dedicato a chi non smette di guardare oltre, a chi trova il coraggio di ripartire e a chi, nonostante tutto, continua a custodire dentro di sé il desiderio dell\'infinito.',
+    imageUrl: '/images/artwork-141.jpg',
+    operaNumber: '141'
+  },
+  {
+    id: '5',
+    title: 'IL CAMMINO DEL DIECI',
+    date: 'Ottobre 2026',
+    category: 'Acrilici su legno naturale',
+    dimensions: '40 x 40 cm',
+    technique: 'Colori acrilici su legno naturale sagomato a mano.',
+    description: 'C\'è un momento, prima di ogni grande impresa, in cui ancora non è accaduto nulla. È il momento del silenzio, quello che precede il rumore dello stadio, l\'urlo della folla, la corsa, il pallone, la vittoria. È lì che comincia questa storia. Un uomo attraversa un corridoio; lo vediamo di spalle, con il numero 10 sulla maglia. Non vediamo il suo volto, perché quel volto potrebbe essere quello di Diego, ma anche quello di ogni uomo che, almeno una volta nella vita, ha inseguito un sogno. Alle sue spalle rimane lo spogliatoio: il luogo delle attese, delle paure, delle parole degli allenatori, degli ultimi consigli, delle mani sulle spalle e delle promesse fatte a se stessi. È il luogo in cui il talento ancora non è gloria e il campione è soltanto un ragazzo che aspetta di entrare in campo. Davanti a lui c\'è il prato verde, lì tutto può cambiare. Un pallone può trasformare un ragazzo povero in un campione. Un dribbling può trasformarsi in una leggenda. Un gol può consegnare un nome alla memoria di milioni di persone. Ma questa opera non vuole fermarsi alla gloria perché dietro ogni mito rimane sempre un uomo. E la vita, a differenza di una partita, non concede tempi supplementari. La stessa strada che conduce verso la luce dello stadio conduce, prima o poi, anche verso il termine del viaggio. Il successo, la fama, l\'adorazione di milioni di persone non possono rendere eterno un essere umano. E così quel Dieci, raffigurato mentre cammina, diventa qualcosa di più di un calciatore; diventa l\'uomo davanti al proprio destino. Prima del mito c\'era un ragazzo. Prima della gloria c\'era un sogno. Prima dello stadio c\'era un corridoio. E dopo il mito, inevitabilmente, rimane l\'uomo. Osservandolo da dietro, si resta per un istante in quel corridoio insieme a lui, consapevoli che ogni vita è fatta di una porta da attraversare, di un sogno da inseguire e di un tempo che, prima o poi, ci chiederà di uscire dal campo.',
+    imageUrl: '/images/artwork-140.jpg',
+    operaNumber: '140'
+  },
+  {
+    id: '6',
+    title: 'LUNA, CUSTODE DEI MIEI PENSIERI',
+    date: 'Settembre 2026',
+    category: 'Acrilici su legno naturale',
+    dimensions: '40 x 80 cm',
+    technique: 'Colori acrilici su legno naturale sagomato a mano.',
+    description: 'Era la notte del quattro settembre quando alzai gli occhi al cielo, vidi la luna e me ne innamorai. Da quella notte la cercai ancora, sera dopo sera, sempre diversa eppure sempre uguale. Mi conquistò il suo fascino discreto, quella luce capace di farsi strada nel buio senza mai pretendere di cancellarlo. Nelle notti più silenziose divenne la mia compagna. Quando avevo bisogno di pensare, lei era lì. Quando cercavo risposte, rimaneva in ascolto. Non parlava, non giudicava, non chiedeva nulla: semplicemente restava. A lei affidai domande senza risposta, pensieri mai pronunciati, inquietudini e desideri. Le raccontai le mie gioie e i miei tormenti, le persone incontrate lungo il cammino, le assenze, i ricordi e quelle piccole verità che soltanto nel silenzio riusciamo a riconoscere. E lei, dall\'alto, continuava a brillare. La luna non mi ha mai promesso nulla. Non mi ha mai detto che tutto sarebbe stato facile. Mi ha semplicemente insegnato che anche nel buio può esistere una luce, e che non sempre occorre illuminare tutto per riuscire a vedere la strada. Mi ha accarezzato gli occhi nelle sere d\'estate, riempito l\'anima di dolcezza e accompagnato nei pensieri più profondi. Ai suoi piedi ho lasciato promesse, sogni e parole; con lei ho condiviso silenzi che valevano più di mille discorsi. Forse è proprio questo il suo incanto: la luna non pretende di essere raggiunta, si lascia guardare, desiderare, contemplare. E rimane lì, sospesa tra cielo e terra, a ricordarci quanto siamo piccoli e, allo stesso tempo, quanto può essere grande ciò che custodiamo dentro di noi. Luna, mia compagna fedele, nelle tue forme mutevoli ho ritrovato la vita, nelle tue imperfezioni la bellezza, nella tua luce una parte di me. E ancora oggi, quando alzo gli occhi al cielo, penso a te... luna !',
+    imageUrl: '/images/artwork-139.jpg',
+    operaNumber: '139'
+  },
+  {
+    id: '7',
     title: 'LE STAGIONI DELL\' ANIMA',
     date: 'Giugno 2026',
     category: 'Acrilici su legno naturale',
@@ -16,7 +82,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '138'
   },
   {
-    id: '2',
+    id: '8',
     title: 'TRE ANIME SOTTO IL CIELO DI ELARIA',
     date: 'Maggio 2026',
     category: 'Acrilici su legno naturale',
@@ -27,7 +93,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '137'
   },
   {
-    id: '3',
+    id: '9',
     title: 'EQUILIBRIO SULL\' ORLO',
     date: 'Marzo 2026',
     category: 'Acrilici su legno naturale',
@@ -38,7 +104,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '136'
   },
   {
-    id: '4',
+    id: '10',
     title: 'LE VERGINI DEL \'73 A NAPOLI',
     date: 'Gennaio 2026',
     category: 'Acrilici su legno naturale',
@@ -49,7 +115,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '135'
   },
   {
-    id: '5',
+    id: '11',
     title: 'OSTENTAZIONE AL GIN',
     date: 'Dicembre 2025',
     category: 'Composizione',
@@ -60,7 +126,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '134'
   },
   {
-    id: '6',
+    id: '12',
     title: 'L\'ECO DEL SILENZIO',
     date: 'Novembre 2025',
     category: 'Acrilici su legno naturale',
@@ -71,7 +137,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '131'
   },
   {
-    id: '7',
+    id: '13',
     title: 'RESIDENZA 127',
     date: 'Giugno 2025',
     category: 'Acrilici su legno naturale',
@@ -82,7 +148,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '127'
   },
   {
-    id: '8',
+    id: '14',
     title: 'ATRANI, ETERNO RIFUGIO',
     date: 'Aprile 2025',
     category: 'Acrilici su legno naturale',
@@ -93,7 +159,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '126'
   },
   {
-    id: '9',
+    id: '15',
     title: 'NAPOLI : CUORE, FEDE E PASSIONE',
     date: 'Marzo 2025',
     category: 'Acrilici su legno naturale',
@@ -104,7 +170,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '124'
   },
   {
-    id: '10',
+    id: '16',
     title: 'QUATTRO PASSI NELLA STORIA',
     date: 'Dicembre 2024',
     category: 'Acrilici su legno naturale',
@@ -115,7 +181,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '122'
   },
   {
-    id: '11',
+    id: '17',
     title: 'VELE AL TRAMONTO',
     date: 'Giugno 2024',
     category: 'Acrilici su legno naturale',
@@ -126,7 +192,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '120'
   },
   {
-    id: '12',
+    id: '18',
     title: 'LE CHIAVI DELLA VITA',
     date: 'Febbraio 2024',
     category: 'Acrilici su legno naturale',
@@ -137,7 +203,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '116'
   },
   {
-    id: '13',
+    id: '19',
     title: 'OCCHI ATTENTI E AUTOREVOLI ASSISTONO...',
     date: 'Maggio 2023',
     category: 'Tecnica Mista',
@@ -148,7 +214,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '111'
   },
   {
-    id: '14',
+    id: '20',
     title: 'ETERNE ARMONIE GEOMETRICHE DEL PAESAGGIO',
     date: 'Gennaio 2023',
     category: 'Acrilici su legno naturale',
@@ -159,7 +225,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '106'
   },
   {
-    id: '15',
+    id: '21',
     title: 'SAN GENNA\' PIENZACE TU !',
     date: 'Dicembre 2022',
     category: 'Acrilici su legno naturale',
@@ -170,7 +236,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '103'
   },
   {
-    id: '16',
+    id: '22',
     title: 'LE TESI E LE ILLUSIONI DI LISA',
     date: 'Novembre 2022',
     category: 'Acrilici su legno naturale',
@@ -181,7 +247,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '102'
   },
   {
-    id: '17',
+    id: '23',
     title: 'UNA SERA IN QUELLA STAGIONE',
     date: 'Giugno 2022',
     category: 'Acrilici su legno naturale',
