@@ -264,17 +264,23 @@ export const BIO_EVENTS: BioEvent[] = [
   {
     id: '1',
     date: 'Nov. 2019',
+    title: "Mostra d\'Arte Contemporanea \"Storie di Vita: Geometrie, Colori ed Emozioni\"",
+    location: 'Biblioteca Comunale di Macerata Campania (CE), Italia'
+  },
+  {
+    id: '2',
+    date: 'Nov. 2019',
     title: "Mostra d'Arte Contemporanea",
     location: 'Galleria Saccone'
   },
   {
-    id: '2',
+    id: '3',
     date: 'Dic. 2019',
     title: 'Mostra d\'Arte "Artisti in Corso"',
     location: 'Teatro Comunale di Caserta'
   },
   {
-    id: '3',
+    id: '4',
     date: 'Nov. 2021',
     title: 'Pubblicazione opere rivista EXPOART (n. 47)'
   }
