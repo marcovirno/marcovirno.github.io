@@ -45,3 +45,11 @@ export interface EditedImageResult {
   imageUrl: string;
   prompt: string;
 }
+
+export interface BioEvent {
+  id: string;
+  date: string;
+  title: string;
+  location?: string;
+  pdfUrl?: string;
+}
