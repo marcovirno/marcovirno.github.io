@@ -35,10 +35,24 @@ const About: React.FC = () => {
           <ul className="space-y-4">
             {BIO_EVENTS.map((event) => (
               <li key={event.id} className="text-justify group cursor-default">
-                <span className="font-serif text-lg group-hover:text-red-600 transition-colors">
-                  <span className="font-bold">{event.date}</span> - <span className="italic">{event.title}</span>
-                  {event.location && <span> - {event.location}</span>}
-                </span>
+                {event.pdfUrl ? (
+                  <a
+                    href={event.pdfUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title="Apri il volantino della mostra (PDF)"
+                    className="font-serif text-lg cursor-pointer underline decoration-red-600 underline-offset-4 hover:text-red-600 transition-colors"
+                  >
+                    <span className="font-bold">{event.date}</span> - <span className="italic">{event.title}</span>
+                    {event.location && <span> - {event.location}</span>}
+                    <span className="ml-2 text-sm font-sans font-bold text-red-600">[PDF]</span>
+                  </a>
+                ) : (
+                  <span className="font-serif text-lg group-hover:text-red-600 transition-colors">
+                    <span className="font-bold">{event.date}</span> - <span className="italic">{event.title}</span>
+                    {event.location && <span> - {event.location}</span>}
+                  </span>
+                )}
               </li>
             ))}
           </ul>
