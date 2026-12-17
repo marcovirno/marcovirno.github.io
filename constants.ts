@@ -271,19 +271,22 @@ export const BIO_EVENTS: BioEvent[] = [
   {
     id: '2',
     date: 'Nov. 2019',
-    title: "Mostra d'Arte Contemporanea",
-    location: 'Galleria Saccone, Santa Maria Capua Vetere (CE), Italia'
+    title: "Mostra d'Arte Contemporanea \"In Quattro\"",
+    location: 'Galleria Saccone, Santa Maria Capua Vetere (CE), Italia',
+    pdfUrl: '/pdf/galleria-saccone-2019.pdf'
   },
   {
     id: '3',
     date: 'Dic. 2019',
     title: 'Mostra d\'Arte "Artisti in Corso"',
-    location: 'Teatro Comunale, Caserta (CE), Italia'
+    location: 'Teatro Comunale, Caserta, Italia',
+    pdfUrl: '/pdf/artisti-in-corso-2019.pdf'
   },
   {
     id: '4',
     date: 'Nov. 2021',
-    title: 'Pubblicazione opere in rivista EXPOART (n. 47)'
+    title: 'Pubblicazione opere rivista EXPOART (n. 47)',
+    pdfUrl: '/pdf/expoart-47-2021.pdf'
   }
 ];
 
