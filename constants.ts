@@ -265,20 +265,20 @@ export const BIO_EVENTS: BioEvent[] = [
     id: '1',
     date: 'Nov. 2019',
     title: "Mostra d\'Arte Contemporanea \"Storie di Vita: Geometrie, Colori ed Emozioni\"",
-    location: 'Biblioteca Comunale di Macerata Campania (CE), Italia',
+    location: 'Biblioteca Comunale, Macerata Campania, Italia',
     pdfUrl: '/pdf/storie-di-vita-2026.pdf'
   },
   {
     id: '2',
     date: 'Nov. 2019',
     title: "Mostra d'Arte Contemporanea",
-    location: 'Galleria Saccone'
+    location: 'Galleria Saccone, Santa Maria Capua Vetere, Italia'
   },
   {
     id: '3',
     date: 'Dic. 2019',
     title: 'Mostra d\'Arte "Artisti in Corso"',
-    location: 'Teatro Comunale di Caserta'
+    location: 'Teatro Comunale di Caserta, Caserta, Italia'
   },
   {
     id: '4',
