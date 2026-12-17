@@ -283,7 +283,7 @@ export const BIO_EVENTS: BioEvent[] = [
   {
     id: '4',
     date: 'Nov. 2021',
-    title: 'Pubblicazione opere in rivista, EXPOART (n. 47)'
+    title: 'Pubblicazione opere in rivista EXPOART (n. 47)'
   }
 ];
 
