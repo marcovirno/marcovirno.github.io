@@ -6,6 +6,17 @@ export const ARTIST_SURNAME = "VIRNO";
 export const ARTWORKS: Artwork[] = [
   {
     id: '1',
+    title: 'OSSERVATORIO ASTRATTO, UN\'ANIMA NELLA REALTA\'',
+    date: 'Dicembre 2026',
+    category: 'Acrilici su legno naturale',
+    dimensions: '40 x 40 x 5,5 cm',
+    technique: 'Colori acrilici su legno naturale sagomato a mano.',
+    description: 'Viviamo in un tempo in cui osservare è diventato più facile che partecipare. Basta uno schermo per entrare, anche solo con lo sguardo, nella vita degli altri, seguirne i passi, curiosare tra i loro successi, le loro difficoltà e i loro momenti più personali. Spesso senza esporsi, senza farsi vedere, con la convinzione di sapere molto più di quanto realmente si conosca. Da una parte c\'è chi osserva, nascosto dietro un telefono, in un mondo fatto di contrasti, apparenze e giudizi silenziosi. Dall\'altra c\'è la vita vera, quella che non si lascia mettere in pausa, che non aspetta il consenso di nessuno e continua il suo cammino, con tutti i suoi colori e le sue sfumature. Una realtà fatta di giornate luminose e momenti difficili, di gioie inaspettate, delusioni, decisioni da prendere e strade da scegliere. È proprio da ciò che accade ogni giorno che nascono le emozioni, quelle che dobbiamo imparare ad accogliere, comprendere e gestire. Possiamo osservare, commentare e immaginare la vita degli altri, ma nessuno schermo potrà mai restituirci fino in fondo la verità di ciò che una persona vive. Perché guardare non significa conoscere, così come osservare non significa partecipare. Il tempo, intanto, non si ferma. La realtà va avanti, con o senza il nostro sguardo, ricordandoci che la vita non è uno spettacolo da seguire, ma un\'esperienza da vivere, con consapevolezza, coraggio e responsabilità. Dedicato a chi sceglie di esserci, anziché limitarsi a guardare; a chi preferisce vivere la propria realtà, piuttosto che perdersi nell\'osservazione di quella degli altri.',
+    imageUrl: '/images/artwork-145.jpg',
+    operaNumber: '145'
+  },
+  {
+    id: '2',
     title: 'METROPOLI VELATA',
     date: 'Dicembre 2026',
     category: 'Acrilici su legno naturale',
@@ -16,7 +27,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '144'
   },
   {
-    id: '2',
+    id: '3',
     title: 'LA BELLEZZA DI PERDERSI',
     date: 'Dicembre 2026',
     category: 'Acrilici su legno naturale',
@@ -27,7 +38,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '143'
   },
   {
-    id: '3',
+    id: '4',
     title: 'CAPRI, UN ANGOLO DI QUIETE',
     date: 'Novembre 2026',
     category: 'Acrilici su legno naturale',
@@ -38,7 +49,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '142'
   },
   {
-    id: '4',
+    id: '5',
     title: 'OLTRE LA SOGLIA, L\'INFINITO',
     date: 'Novembre 2026',
     category: 'Acrilici su legno naturale',
@@ -49,7 +60,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '141'
   },
   {
-    id: '5',
+    id: '6',
     title: 'IL CAMMINO DEL DIECI',
     date: 'Ottobre 2026',
     category: 'Acrilici su legno naturale',
@@ -60,7 +71,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '140'
   },
   {
-    id: '6',
+    id: '7',
     title: 'LUNA, CUSTODE DEI MIEI PENSIERI',
     date: 'Settembre 2026',
     category: 'Acrilici su legno naturale',
@@ -71,7 +82,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '139'
   },
   {
-    id: '7',
+    id: '8',
     title: 'LE STAGIONI DELL\' ANIMA',
     date: 'Giugno 2026',
     category: 'Acrilici su legno naturale',
@@ -82,7 +93,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '138'
   },
   {
-    id: '8',
+    id: '9',
     title: 'TRE ANIME SOTTO IL CIELO DI ELARIA',
     date: 'Maggio 2026',
     category: 'Acrilici su legno naturale',
@@ -93,7 +104,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '137'
   },
   {
-    id: '9',
+    id: '10',
     title: 'EQUILIBRIO SULL\' ORLO',
     date: 'Marzo 2026',
     category: 'Acrilici su legno naturale',
@@ -104,7 +115,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '136'
   },
   {
-    id: '10',
+    id: '11',
     title: 'LE VERGINI DEL \'73 A NAPOLI',
     date: 'Gennaio 2026',
     category: 'Acrilici su legno naturale',
@@ -115,7 +126,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '135'
   },
   {
-    id: '11',
+    id: '12',
     title: 'OSTENTAZIONE AL GIN',
     date: 'Dicembre 2025',
     category: 'Composizione',
@@ -126,7 +137,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '134'
   },
   {
-    id: '12',
+    id: '13',
     title: 'L\'ECO DEL SILENZIO',
     date: 'Novembre 2025',
     category: 'Acrilici su legno naturale',
@@ -137,7 +148,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '131'
   },
   {
-    id: '13',
+    id: '14',
     title: 'RESIDENZA 127',
     date: 'Giugno 2025',
     category: 'Acrilici su legno naturale',
@@ -148,7 +159,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '127'
   },
   {
-    id: '14',
+    id: '15',
     title: 'ATRANI, ETERNO RIFUGIO',
     date: 'Aprile 2025',
     category: 'Acrilici su legno naturale',
@@ -159,7 +170,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '126'
   },
   {
-    id: '15',
+    id: '16',
     title: 'NAPOLI : CUORE, FEDE E PASSIONE',
     date: 'Marzo 2025',
     category: 'Acrilici su legno naturale',
@@ -170,7 +181,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '124'
   },
   {
-    id: '16',
+    id: '17',
     title: 'QUATTRO PASSI NELLA STORIA',
     date: 'Dicembre 2024',
     category: 'Acrilici su legno naturale',
