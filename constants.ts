@@ -192,7 +192,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '122'
   },
   {
-    id: '17',
+    id: '18',
     title: 'VELE AL TRAMONTO',
     date: 'Giugno 2024',
     category: 'Acrilici su legno naturale',
@@ -203,7 +203,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '120'
   },
   {
-    id: '18',
+    id: '19',
     title: 'LE CHIAVI DELLA VITA',
     date: 'Febbraio 2024',
     category: 'Acrilici su legno naturale',
@@ -214,7 +214,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '116'
   },
   {
-    id: '19',
+    id: '20',
     title: 'OCCHI ATTENTI E AUTOREVOLI ASSISTONO...',
     date: 'Maggio 2023',
     category: 'Tecnica Mista',
@@ -225,7 +225,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '111'
   },
   {
-    id: '20',
+    id: '21',
     title: 'ETERNE ARMONIE GEOMETRICHE DEL PAESAGGIO',
     date: 'Gennaio 2023',
     category: 'Acrilici su legno naturale',
@@ -236,7 +236,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '106'
   },
   {
-    id: '21',
+    id: '22',
     title: 'SAN GENNA\' PIENZACE TU !',
     date: 'Dicembre 2022',
     category: 'Acrilici su legno naturale',
@@ -247,7 +247,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '103'
   },
   {
-    id: '22',
+    id: '23',
     title: 'LE TESI E LE ILLUSIONI DI LISA',
     date: 'Novembre 2022',
     category: 'Acrilici su legno naturale',
@@ -258,7 +258,7 @@ export const ARTWORKS: Artwork[] = [
     operaNumber: '102'
   },
   {
-    id: '23',
+    id: '24',
     title: 'UNA SERA IN QUELLA STAGIONE',
     date: 'Giugno 2022',
     category: 'Acrilici su legno naturale',
@@ -305,5 +305,5 @@ export const BIO_TEXT = {
   IT: `Nasco a Belvedere Marittimo (Cosenza) nel 1973 e vivo in Campania. Dopo un percorso professionale consolidato in ambito amministrativo e contabile, nel 2013 intraprendo, da autodidatta, una svolta decisiva: la scoperta di una passione profonda e necessaria per l\'arte. Da quel momento, creatività e manualità diventano linguaggi complementari attraverso cui dare forma al mio mondo interiore. Il fulcro della mia ricerca artistica è il legno, sagomato a mano e trasformato in piccoli tasselli che si compongono in tavole capaci di raccontare storie di vita. Ogni opera nasce da un processo lento e meditato, in cui la materia incontra il colore acrilico, utilizzato in modo originale e non convenzionale, per generare forme contemporanee e cromie vibranti. Il mio stile si riconosce nell\'equilibrio tra struttura e sentimento, tra tecnica e sensibilità. Le mie creazioni non mirano alla semplice rappresentazione, ma alla trasmissione di emozioni autentiche, intime, talvolta essenziali, talvolta intense. Ogni lavoro è un pezzo unico e irripetibile, frutto di una ricerca costante che pone al centro l\'esperienza umana e la sua traduzione visiva. L\'arte, per me, è un atto di verità: un dialogo silenzioso tra materia, colore e memoria.`
 };
 
-// Select the profile photo from available images in public/imagesz
+// Select the profile photo from available images in public/images
 export const ARTIST_PROFILE_PHOTO = "/images/marco-virno-portrait.jpg";
